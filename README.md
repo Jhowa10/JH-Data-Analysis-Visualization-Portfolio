@@ -5,6 +5,6 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 
 ## SQL Projects
 ## R Projects
-[Example KPI Report]([https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/main/Example%20Quarterly%20KPI%20Report%20(R-Quarto)](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0f3abb269139cd28909ea74ce43a4ba99a60de8d/Example%20KPI%20Report%20(R-Quarto))) –  Designed
+[Example KPI Report]([https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/main/Example%20Quarterly%20KPI%20Report%20(R-Quarto)](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0f3abb269139cd28909ea74ce43a4ba99a60de8d/Example%20KPI%20Report%20(R-Quarto)))
 ## Python Projects
 ## Tableau Projects
