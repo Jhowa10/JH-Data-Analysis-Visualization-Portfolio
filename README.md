@@ -9,7 +9,7 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 * [Example KPI Report](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0f3abb269139cd28909ea74ce43a4ba99a60de8d/Example%20KPI%20Report%20(R-Quarto)) (R, Quarto)
 
 ## Python Projects
-* [Interactive Visualization of Probabilistic Data]() (Python, Visualization) [Code+Static Viz]() | [Interactive Viz](https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv)
+* [Interactive Visualization of Probabilistic Data]() (Python, Visualization) [Code+Static Viz]() | [Interactive Viz]
 
   https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv?usp=sharing
 ## Tableau Projects
