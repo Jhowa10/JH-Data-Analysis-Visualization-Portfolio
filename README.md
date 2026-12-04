@@ -4,7 +4,14 @@ Hello and welcome to my portfolio! This repository contains data analysis and vi
 Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inquiries.
 
 ## SQL Projects
+* <ins>**GoodThought NGO Query & Analysis**</ins> (_SQL_): exploring project donations and  impact.
+  
+    [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0537d97f6f9149dfeafe8c2ebdbd7056b0f21a1f/JH_SQL_NGO%20Donors.ipynb)
 
+* <ins>**Mental Health in International Students Query & Analysis**</ins> (_SQL_): exploring if length of stay impacts the mental health experience of international students
+  
+    [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/7d207f8ac499f8e6a59ba4d7e54793b90181462d/JH_SQL_Student%20Mental%20Health.ipynb)
+  
 ## R Projects
 * [Example KPI Report](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0f3abb269139cd28909ea74ce43a4ba99a60de8d/Example%20KPI%20Report%20(R-Quarto)) (_R, Quarto_)
 
