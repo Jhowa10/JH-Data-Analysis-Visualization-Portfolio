@@ -32,5 +32,5 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 
   [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/e568018b94deecb6ca2a49c7edc9e62061eaccb0/JH_Sample_Analysis_Python_Sports.ipynb)]
 ## Tableau Projects
-[<img width="1512" height="982" alt="Screenshot 2026-12-03 at 11 03 20 PM" src="https://github.com/user-attachments/assets/c7d9918b-16d5-4037-8a15-ea546b809a89" />](https://public.tableau.com/shared/7GXW3H9P2?:display_count=n&:origin=viz_share_link)
+[<img width="1212" height="682" alt="Screenshot 2026-12-03 at 11 03 20 PM" src="https://github.com/user-attachments/assets/c7d9918b-16d5-4037-8a15-ea546b809a89" />](https://public.tableau.com/shared/7GXW3H9P2?:display_count=n&:origin=viz_share_link)
 
