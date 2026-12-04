@@ -9,15 +9,19 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 * [Example KPI Report](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/0f3abb269139cd28909ea74ce43a4ba99a60de8d/Example%20KPI%20Report%20(R-Quarto)) (_R, Quarto_)
 
 ## Python Projects
-* <ins>**Interactive Visualization of Probabilistic Data**</ins> (_Python, JupyterLab, Dynamic Visualization_): Please note that the visualization will be static when first opening in Google Collab. You can initialize interactivity by selecting "Run All" (or running the final cell).
+* <ins>**Probabilistic Data Interactive Visualization**</ins> (_Python, JupyterLab, Dynamic Visualization_): Please note that the visualization will be static when first opening in Google Collab. You can initialize interactivity by selecting "Run All" (or running the final cell).
   
     [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb) | [Google Collab: Interactive Widget](https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv?usp=sharing)]
   
-* <ins>**NCEI Climate Data**</ins> (_Python, JupyterLab, Static Visualization_): cleansing and visualization of climate data in Ann Arbor, MI.
+* <ins>**NCEI Climate Data**</ins> (_Python, JupyterLab, Static Visualization_): exploring climate data in Ann Arbor, MI.
 
-  [[Github Code + Visualization]()]
+  [[Github Code + Visualization](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/e568018b94deecb6ca2a49c7edc9e62061eaccb0/JH_Sample_Visualization_Python_GHCNd.ipynb)]
 
-* <ins>**Major League Sports Analysis**</ins> (_Python, JupyterLab, Pearson Coefficient_): cleansing and analyzing win-loss rations across the four major league US sports organizations (NFL, NBA, MLB, NHL).
+* <ins>**UN Energy Indicators Analysis & Visualization**</ins> (_Python, JupyterLab, Pearson Correlation): Exploring energy supplies per capita and renewable energy across highest GDP countries.
 
-  [[Github Code]()]
+  [[Github Code + Visualization](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/e568018b94deecb6ca2a49c7edc9e62061eaccb0/JH_Sample_Analysis_Python_Energy.ipynb)]
+
+* <ins>**Major League Sports Analysis**</ins> (_Python, JupyterLab, Pearson Correlation): exploring win-loss rations across the four major league US sports organizations (NFL, NBA, MLB, NHL).
+
+  [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/e568018b94deecb6ca2a49c7edc9e62061eaccb0/JH_Sample_Analysis_Python_Sports.ipynb)]
 ## Tableau Projects
