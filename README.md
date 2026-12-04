@@ -15,5 +15,9 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
   
 * <ins>**NCEI Climate Data**</ins> (_Python, JupyterLab, Static Visualization_): cleansing and visualization of climate data in Ann Arbor, MI.
 
-  [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb)]
+  [[Github Code + Visualization]()]
+
+* <ins>**Major League Sports Analysis**</ins> (_Python, JupyterLab, Pearson Coefficient_): cleansing and analyzing win-loss rations across the four major league US sports organizations (NFL, NBA, MLB, NHL).
+
+  [[Github Code]()]
 ## Tableau Projects
