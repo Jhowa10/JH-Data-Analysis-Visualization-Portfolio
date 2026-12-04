@@ -11,5 +11,5 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 ## Python Projects
 * <ins>**Interactive Visualization of Probabilistic Data**</ins> (_Python, JupyterLab, Visualization_): Please note that the visualization will be static when first opening in Google Collab. You can initialize interactivity by selecting "Run All" (or running the final cell).
   
-[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb) | [Google Collab: Interactive Widget](https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv?usp=sharing)
+    [Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb) | [Google Collab: Interactive Widget](https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv?usp=sharing)
 ## Tableau Projects
