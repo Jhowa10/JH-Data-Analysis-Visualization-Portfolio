@@ -32,8 +32,8 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
 
   [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/e568018b94deecb6ca2a49c7edc9e62061eaccb0/JH_Sample_Analysis_Python_Sports.ipynb)]
 ## Tableau Projects
-_You can click each image to navigate to the interactive Tableau Viz_
+_You can click each image to navigate to the interactive Tableau Viz!_
 
-[<img width="1470" height="955" alt="Screenshot 2026-12-03 at 11 03 20 PM" src="https://github.com/user-attachments/assets/c0963b14-14fe-4373-a930-7fba74c95017" />](https://public.tableau.com/shared/7GXW3H9P2?:display_count=n&:origin=viz_share_link)
+[<img width="882" height="573" alt="Screenshot 2026-12-03 at 11 03 20 PM" src="https://github.com/user-attachments/assets/c0963b14-14fe-4373-a930-7fba74c95017" />](https://public.tableau.com/shared/7GXW3H9P2?:display_count=n&:origin=viz_share_link)
 
 
