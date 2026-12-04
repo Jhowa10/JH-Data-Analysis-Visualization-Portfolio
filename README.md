@@ -14,5 +14,6 @@ Feel free to [reach out](https://www.linkedin.com/in/JalonHoward/) with any inqu
     [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb) | [Google Collab: Interactive Widget](https://colab.research.google.com/drive/1PyDy_gbZhBpB5PQEvEP70qZY13zhJ0bv?usp=sharing)]
   
 * <ins>**NCEI Climate Data**</ins> (_Python, JupyterLab, Static Visualization_): cleansing and visualization of climate data in Ann Arbor, MI.
-    [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb)]
+
+  [[Github Code](https://github.com/Jhowa10/JH-Data-Analysis-Visualization-Portfolio/blob/c129ccce5f83319a42234b5e717faece89ca0aa7/JalonH_InteractiveVisualization_Python.ipynb)]
 ## Tableau Projects
